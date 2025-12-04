@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Addmission Form</title>
+    </head>
+    <body>
+        <h2 style="font-family: 'Times New Roman', Times, serif;text-align: center;">Addmission Form</h2>
+        <form>
+            <fieldset>
+                <legend style="font-weight: bold;">Personal Information</legend>
+                <label for="text">Full Name :</label>
+                <input type="text" required style="margin: 10px;"><br>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" class="dob" name="dob" style="margin: 10px;"><br>
+                <label for="gender">Gender: </label>
+                <input type="radio" name="gender" id="male" value="male" style="margin: 10px;">Male
+                <input type="radio" name="gender" id="female" value="female" style="margin: 10px;">Female
+                <input type="radio" name="gender" id="other" value="other" style="margin: 10px;">Other<br>
+                <label for="nationality">Nationality:</label>
+                <input type="text" name="nationality" id="nationality" required placeholder="Enter your nationality" style="margin: 10px;"><br>
+                <lable for="faters name">Father's Name:</lable>
+                <input type="text" name="fathern" id="fathern" required style="margin: 10px;"><br>
+                <lable for="mothers name">Mother's Name:</lable>
+                <input type="text" name="mothern" id="mothern" required style="margin: 10px;"><br>
+                <label for="blood">Blood Group:</label>
+                <select id="Blood group" name="Blood group" value="none" style="margin: 10px;">
+                    <option id="O+" value="O+">O+</option>
+                    <option id="O-" value="O-">O-</option>
+                    <option id="A+" value="A+">A+</option>
+                    <option id="A-" value="A-">A-</option>
+                    <option id="AB+" value="AB+">AB+</option>
+                    <option id="AB-" value="AB-">AB-</option>
+                    <option id="B+" value="B+">B+</option>
+                    <option id="B-" value="B-">B-</option>
+                </select><br>
+                <label for="religion">Religion:</label>
+                <input type="text" name="religion" placeholder="eg. muslim,hindu,christian" style="margin: 10px;">
+                <h4>Permanent Address</h4>
+                <label for="House">House: </label>
+                <input type="text" name="house" id="house" required placeholder="enter your house number" style="margin: 10px;"><br>
+                <label for="city">City: </label>
+                <input type="text" name="city" id="city" required style="margin: 10px;"><br>
+                <label for="district">District: </label>
+                <input type="text" name="district" id="district" style="margin: 10px;"><br>
+                <label for="country">Country: </label>
+                <input type="text" name="country" id="country" requiredstyle="margin: 10px;"><br>
+                <label for="postal code">Postal Code: </label>
+                <input type="text" name="pscode" id="pscode" style="margin: 10px;"><br>
+                <h4>Present Address</h4>
+                <input type="checkbox" name="sameadd" id="sameadd">same as Permanent address<br>
+                <label for="House">House: </label>
+                <input type="text" name="house" id="house" required placeholder="enter your house number" style="margin: 10px;"><br>
+                <label for="city">City: </label>
+                <input type="text" name="city" id="city" required style="margin: 10px;"><br>
+                <label for="district">District: </label>
+                <input type="text" name="district" id="district" style="margin: 10px;"><br>
+                <label for="country">Country: </label>
+                <input type="text" name="country" id="country" requiredstyle="margin: 10px;"><br>
+                <label for="postal code">Postal Code: </label>
+                <input type="text" name="pscode" id="pscode" style="margin: 10px;"><br>
+                <label for="'email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="xyz@gmail.com" style="margin: 10px;"><br>
+                <label for="mobileNo">Mobile Number:</label>
+                <input type="tel" name="mobile" required placeholder="eg. 013xxxxx345" maxlength="11" style="margin: 10px;"><br>
+                <label for="emercontact">Emergency Contact:</label>
+                <input type="tel" name="emercontact" id="emercontact" required placeholder="eg. 013xxxxx345" maxlength="11" style="margin: 10px;">
+                <label for="relemer">Relation:</label>
+                <input type="text" name="relemer" id="relemer"><br>
+            </fieldset>
+            <fieldset>
+                <legend style="font-weight: bold;">Academic Information</legend>
+                <label for="hsc">College Name:</label>
+                <input type="text" name="college" id="college" style="margin: 10px;"><br>
+                <label for="pass">Passing Year:</label>
+                <input type="date" name="passc" id="passc" style="margin: 10px;"><br>
+                <label for="grade">Grade:</label>
+                <input type="text" name="gradec" id="gradec" style="margin: 10px;"><br>
+                <label for="ssc">School Name:</label>
+                <input type="text" name="School" id="School" style="margin: 10px;"><br>
+                <label for="passschool">Passing Year:</label>
+                <input type="date" name="passschool" id="passschool" style="margin: 10px;"><br>
+                <label for="grade">Grade:</label>
+                <input type="text" name="grades" id="grades" style="margin: 10px;"><br>
+                <label for="course">Select your course</label>
+                <select id="course" name="course" value="none" style="margin: 10px;">
+                    <option id="cse" value="cse">CSE</option>
+                    <option id="llb" value="llb">LLB</option>
+                    <option id="eee" value="eee">EEE</option>
+                </select><br>
+                <label for="photo">upload your photo</label>
+                <input type="file" id="photo" name="photo" style="margin: 10px;"><br>
+                <button type="reset" id="reset">Reset</button>
+                <button type="submit" id="submit">Submit</button>
+        </form>
+    </body>
+</html>

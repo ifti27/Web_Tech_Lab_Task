@@ -1,0 +1,32 @@
+#sidebar{
+    width: 18%;
+    height: 100vh;
+    padding: 5px;
+    display: inline-block;
+    border: 1px solid black;
+    background-color: aliceblue;
+}
+#main{
+    width: 60%;
+    height: 100vh;
+    padding: 5px;
+    margin: 0px 6px 0px 6px;
+    display: inline-block;
+    border: 1px solid black;
+    background-color: beige;
+}
+#ad{
+    width: 18%;
+    height: 100vh;
+    padding: 5px;
+    display: inline-block;
+    border: 1px solid black;
+    background-color: azure;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    margin:0px;
+}

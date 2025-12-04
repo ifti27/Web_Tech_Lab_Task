@@ -1,0 +1,134 @@
+body{
+    margin: 0px;
+}
+header{
+    background-color: burlywood;
+    margin: 0px;
+}
+footer{
+    background-color:antiquewhite;
+    color:black;
+    padding: 15px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    position: relative;
+    width: 100%;
+    bottom: 0px;
+}
+.social{
+    text-decoration: none;
+    color: black;
+    padding: 10px 10px 10px 0px;
+}
+.sidebar{
+    width: 300px;
+    height: 700px;
+    display: inline-block;
+    background-color:floralwhite;
+    padding: 10px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.content{
+    display: flex;
+    justify-content: top;
+}
+.ad{
+    height: 300px;
+    width: 280px;
+    padding: 5px;
+    margin: 5px;
+    border: 2px solid black;
+    border-radius: 10%;
+    background-color: aliceblue;
+
+}
+.back{
+    text-align: center;
+    padding:10px;
+}
+#back{
+    width: 80px;
+    height: 40px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: black;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+.news img{
+    height: 300px;
+    width: 600px;
+}
+time{
+    font-style: italic;
+}
+.news{
+    display: inline-block;
+    width: 70%;
+    padding-left: 30px;
+    margin-top: 0px;
+}
+.news article{
+    text-align: justify;
+    margin: 10px 0px 10px 0px;
+}
+.news a{
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.news a:hover{
+    text-decoration: underline;
+    color: black;
+}
+#logo{
+    height: 120px;
+    width: 120px;
+}
+.heading{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 30px;
+   padding-bottom: 0px;
+}
+.slogan{
+    text-align: center;
+    padding-bottom: 20px;
+    padding-left: 35px;
+    margin: 0px;
+    font-size: 25px;
+    font-style: italic;
+}
+.nav ul {
+    list-style-type: none;
+    background-color:antiquewhite;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.nav a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.nav a:hover {
+    background-color:bisque;
+}
+
+.nav li {
+    float: left;
+}
+.headline:hover{
+    color: black;
+}

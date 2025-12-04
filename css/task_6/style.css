@@ -1,0 +1,38 @@
+.card{
+    border: 3px solid black;
+    height: 500px;
+    width: 600px;
+    position: relative;
+    background-color: lavender;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+p{
+    text-align: justify;
+    padding: 20px;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 60%;
+    display: inline-block;
+    padding: 10px;
+}
+h2{
+    display: inline-block;
+    position: absolute;
+
+}
+.status{
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: 2px solid black;
+    border-radius: 10%;
+    background-color: rgb(72, 176, 72);
+}

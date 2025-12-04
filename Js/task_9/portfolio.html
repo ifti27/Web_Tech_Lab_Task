@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio</title>
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header >
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#about" id="abt">About</a></li>
+                    <li><a href="#project" id="pjt">Projects</a></li>
+                    <li><a href="#contact" id="con">Contact</a></li>
+                </ul>
+            </nav>
+            <p id="greet"></p>
+        </header>
+        <div style="text-align: justify;margin: auto;width: 600px;" id="about">
+            <h1 style="text-align: center;">I'm Muhtasin Ifti</h1>
+            I am a dedicated and passionate Computer Science and Engineering 
+            undergraduate at the American International University Bangladesh (AIUB). My academic and professional interests lie in the fields of Artificial Intelligence, 
+            Machine Learning, and Software Development. I am deeply committed to developing innovative, data-driven solutions that address real-world challenges. 
+            Through my projects and research work, I strive to integrate modern AI techniques with intelligent system design to enhance automation, efficiency, and user experience.
+            I am constantly exploring new technologies, expanding my technical expertise, and refining my problem-solving abilities to prepare for a future in advanced AI research 
+            and professional development.
+        </div>
+        <div id="project" style="text-align: justify;margin: auto;width: 600px;display: none;">
+            <h2 style="margin-bottom: 10px;">Projects</h2>
+            <ul>
+                <li>E-Health Management BD </li>
+                <li>Banking App</li>
+                <li>Pocket Savvy</li>
+                <li>Smoke & Gas Alert with Auto Exhaust Fan</li>
+                <li>Smart Fan Control</li>
+                <li>Smart Parking System</li>
+            </ul>
+        </div>
+        <form onsubmit="return formValidate()">
+            <div id="contact" style="margin: auto;width: 600px; text-align: left;display: none;">
+                <h2 style="margin-bottom: 10px;">Contact</h2>
+                <label>Name</label><br>
+                <input type="text" id="name" placeholder="enter your name">
+                <span id="nameErr"></span><br>
+                <label>Email</label><br>
+                <input type="email" id="email" placeholder="e.g. xyz@gmail.com">
+                <span id="emailErr"></span><br>
+                <label>Message</label><br>
+                <textarea rows="5" cols="30" id="message" placeholder="type your queries"></textarea>
+                <span id="msgErr"></span><br>
+                <button type="submit" style="margin-top: 10px;background-color: dodgerblue;">Submit</button>
+            </div>
+        </form>
+    </body>
+</html>
